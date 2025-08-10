@@ -1,0 +1,7 @@
+C:\Users\Joao\OneDrive\AED-2025\TrabalhoPraticoAED\TrabalhoPraticoAED\bin\Debug\TrabalhoPraticoAED.exe.config
+C:\Users\Joao\OneDrive\AED-2025\TrabalhoPraticoAED\TrabalhoPraticoAED\bin\Debug\TrabalhoPraticoAED.exe
+C:\Users\Joao\OneDrive\AED-2025\TrabalhoPraticoAED\TrabalhoPraticoAED\bin\Debug\TrabalhoPraticoAED.pdb
+C:\Users\Joao\OneDrive\AED-2025\TrabalhoPraticoAED\TrabalhoPraticoAED\obj\Debug\TrabalhoPraticoAED.csproj.AssemblyReference.cache
+C:\Users\Joao\OneDrive\AED-2025\TrabalhoPraticoAED\TrabalhoPraticoAED\obj\Debug\TrabalhoPraticoAED.csproj.CoreCompileInputs.cache
+C:\Users\Joao\OneDrive\AED-2025\TrabalhoPraticoAED\TrabalhoPraticoAED\obj\Debug\TrabalhoPraticoAED.exe
+C:\Users\Joao\OneDrive\AED-2025\TrabalhoPraticoAED\TrabalhoPraticoAED\obj\Debug\TrabalhoPraticoAED.pdb
